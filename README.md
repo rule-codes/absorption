@@ -4,6 +4,13 @@ Use this package when a value is absorption: the share of energy a surface absor
 
 Class: atom.
 
+Licence: AGPL 3.0 only, or the [commercial licence](https://rule.codes/licence), from €1,000 a year.
+
+## Install
+
+- `.package(url: "https://github.com/rule-codes/absorption", branch: "main")`
+- `.product(name: "Absorption", package: "absorption")`
+
 ## Products
 
 - `Absorption` (library)
